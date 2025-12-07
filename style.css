@@ -1,0 +1,86 @@
+/* Global Theme */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #F5EEDC; /* cream */
+    color: #0A1D37; /* dark blue text */
+}
+
+/* Centered main headings */
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 30px;
+    color: #0A1D37;
+}
+
+/* Subheadings */
+h2, h3 {
+    color: #0A1D37;
+    margin-left: 20px;
+}
+
+/* Paragraph style */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-left: 20px;
+}
+
+/* List styling */
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+li {
+    background: white;
+    margin: 12px 0;
+    padding: 14px;
+    width: 85%;
+    border-radius: 10px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.15);
+    font-size: 18px;
+}
+
+/* Navigation Buttons (links to pages) */
+.navbar {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.navbar a {
+    background-color: #0A1D37; /* dark blue */
+    color: #F5EEDC; /* cream */
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #13345F;
+    transform: translateY(-3px);
+}
+
+/* Make list links look normal */
+a {
+    text-decoration: none;
+    color: #0A1D37;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Page container */
+.container {
+    width: 90%;
+    margin: auto;
+    margin-top: 30px;
+}
